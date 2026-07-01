@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /includes/
+Disallow: /downloads/
+Disallow: /invoices/
+Sitemap: http://localhost:8080/tp7_digital/sitemap.php

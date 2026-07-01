@@ -1,0 +1,10 @@
+[10-Jun-2026 02:17:38 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'where clause' in C:\xampp\htdocs\tp7_digital\admin\index.php:15
+Stack trace:
+#0 C:\xampp\htdocs\tp7_digital\admin\index.php(15): PDO->query('SELECT COUNT(*)...')
+#1 {main}
+  thrown in C:\xampp\htdocs\tp7_digital\admin\index.php on line 15
+[10-Jun-2026 02:17:38 Asia/Kolkata] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'where clause' in C:\xampp\htdocs\tp7_digital\admin\index.php:15
+Stack trace:
+#0 C:\xampp\htdocs\tp7_digital\admin\index.php(15): PDO->query('SELECT COUNT(*)...')
+#1 {main}
+  thrown in C:\xampp\htdocs\tp7_digital\admin\index.php on line 15
